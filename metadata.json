@@ -1,0 +1,6 @@
+{
+  "name": "AppForge Studio",
+  "description": "Two-page HTML Web2APK and Web2iOS Shortcut builder with instant Android wrapper, iOS mobileconfig profile, and standalone HTML code downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
